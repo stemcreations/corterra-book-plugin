@@ -1,7 +1,7 @@
 # Corterra Book
 
 Run your Corterra Book booking business from Claude or ChatGPT. This plugin connects the AI
-app to your own Corterra Book account and adds nine skills, step-by-step guides the AI
+app to your own Corterra Book account and adds ten skills, step-by-step guides the AI
 follows for the jobs owners ask for most:
 
 - **set-up-my-business**: set up a new business, or see what is already set up
@@ -12,6 +12,7 @@ follows for the jobs owners ask for most:
 - **services-and-products**: add or change services, classes, add-ons and retail items
 - **memberships-and-packs**: add or change memberships, packs and combos, and what the online shop sells
 - **hours-and-closures**: change your hours, close for a day or part of a day, set holidays
+- **forms-and-waivers**: build waivers, consent and intake forms in your own words, start from a ready-made massage or facial intake, and send a customer a form to sign
 - **weekly-review**: last week's bookings, new clients, no-shows and sales, and next week's gaps
 
 ## How to use it
