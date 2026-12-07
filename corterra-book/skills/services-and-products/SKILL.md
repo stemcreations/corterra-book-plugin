@@ -38,7 +38,7 @@ Copy the list for the job and tick it off.
 - [ ] Otherwise ask for whatever is missing of the length and the price, and for a group, how many people at most and what each extra person pays.
 - [ ] Put it in a category: read `list_product_categories()` and use the one that fits. Create one with `create_product_category()` only when none does.
 - [ ] Read it back, wait for the yes, and save with `create_product()`. Refused `tax_code_required`: read `list_tax_codes()`, ask which fits, and save again with `tax_code`.
-- [ ] On Pro, ask who performs it: read `list_providers()`, then `set_provider_products()` for each chosen provider with their current `product_ids` plus the new one.
+- [ ] On Pro, ask who performs it: read `list_providers()`, then `set_provider_products()` for each chosen provider with their current `product_ids` plus the new one. A provider with `show_in_booking` false is hidden from the booking page: customers can't pick it, so a service only hidden providers do can't be booked online. Say so when every provider chosen is hidden.
 
 **A class**
 - [ ] Ask the length, the price, the seats in each session, and the times: which weekdays and start times from which date, or a list of dates. On Pro, ask whether it runs on a provider or a room.
@@ -76,6 +76,7 @@ Copy the list for the job and tick it off.
 - A members-only service can be saved before its membership exists, but nobody can book it until a membership includes it: say so.
 - Refused `no_performer`: the add-on's providers would leave one of its services with nobody to do it, and the message names the service.
 - `set_provider_products()` replaces the provider's whole list. Taking a couples service off a provider can leave it with fewer providers than people: nothing refuses that, the Products page flags it, so say so first.
+- Customers count only providers shown on the booking page (`show_in_booking`). A couples service with fewer shown providers than people, or any service whose every provider is hidden, is off the booking page; staff and you still book it, and the Products page flags it.
 - `list_products()` returns 25 at a time: check `complete` before counting.
 
 ## Hand off

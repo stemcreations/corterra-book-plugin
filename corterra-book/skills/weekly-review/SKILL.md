@@ -47,6 +47,7 @@ Copy this list and tick it off.
 - The packs' `liability` is an estimate at today's list price. Quote its `basis`, and say the total leaves out any `unpriced_packs`.
 - The `never` band of packs is people with no visit on record; it is not a count of people who never came.
 - `repeat_offenders` is customers with two or more no-shows or late cancels; `customers_with_incidents` counts everyone with one.
+- A quiet provider hidden from the booking page (`show_in_booking` false in `list_providers()`) is quiet because only staff book it: say so before suggesting customers fill it.
 - `late_cancels_recorded` false: late cancels are not recorded while the no-show fee is off, so never report "no late cancellations". Say what `late_cancel_note` says.
 - `find_schedule_gaps()` and `list_upcoming_classes()` count forward from today, today included.
 - A day's own `utilization_pct` blends every column, and a column with many seats holds it near 0%. Never call a day empty from it; give each column's share from `columns`.
