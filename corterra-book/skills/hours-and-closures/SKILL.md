@@ -43,6 +43,7 @@ Copy the list for the job and tick it off.
 - [ ] Read back the whole week as it will be, and say that bookings already made outside the new hours stay where they are.
 - [ ] On the yes, `remove_business_hours()` each row being replaced, by its `id`, then `add_business_hours()` each new day: days run 0 = Monday to 6 = Sunday, times are 24-hour `HH:MM`.
 - [ ] A provider's hours (Pro): `update_provider()` with `hours`, that provider's whole week, every day that stays plus the change.
+- [ ] A provider customers should stop booking online, but staff keep booking, is not a closure: `update_provider()` with `show_in_booking` false hides it from the booking page (customers can't pick it or be told its name; its bookings stay). Ask first, and say that a service only it does can't be booked online.
 
 **A whole day closed**
 - [ ] Ask whether the whole business is closed or only some providers (a provider's day off).
