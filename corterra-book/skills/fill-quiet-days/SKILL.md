@@ -44,6 +44,7 @@ Copy this checklist and tick it off as you go.
 - Its `examples` lead with whoever booked that column on that weekday the biggest share of their visits there, so someone who came once, on that day, comes first (`visits_on_weekday` 1, `weekday_share_pct` 100). Call someone a regular only when they came several times; otherwise say they came once.
 - People who had a marketing email within the business's `cooldown_days` are already left off its lists. Never add them back to a campaign by hand. The owner can't change those days; Corterra Book support sets them.
 - `find_schedule_gaps()` names no customers: who to invite comes from `suggest_fill_campaign()`.
+- `send_draft_campaign()` answers `queued`: the send starts within a minute. Tell the owner it is on its way, not that it has gone.
 - Over the daily sending limit a campaign ends `partially_sent`. Call `send_draft_campaign()` again the next day: it reaches only the people not yet emailed, never anyone twice. The preview shows that limit as `sent_today` of `daily_cap`. Its `sent_this_month` of `monthly_allotment` is the plan's monthly allowance and stops nothing: never say a campaign is held up by it.
 - `send_offer_email()` answering `failed` or `deferred` did not send: tell the owner, never say it went. Refused `opted_out`: that customer unsubscribed from marketing email.
 - A code never adds to a membership discount, and members-only services never take a code.

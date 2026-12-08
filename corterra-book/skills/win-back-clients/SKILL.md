@@ -63,6 +63,7 @@ Copy the list for the owner's question and tick it off, then reach the people th
 - A member with `payment_past_due` has a card problem the owner sorts out in the dashboard; a win-back note is not the answer. A plan for staff is not a lost customer either: show `tier_name` so the owner can skip it.
 - Someone with `email_marketing_opted_out` unsubscribed from marketing email: they go on the call list, never in a campaign.
 - A campaign sends one message to everyone, so it cannot name each person's own pack balance. For that, the owner calls or texts.
+- `send_draft_campaign()` answers `queued`: the send starts within a minute. Tell the owner it is on its way, not that it has gone.
 - Only the daily sending limit stops a campaign: the preview shows it as `sent_today` of `daily_cap`. Over it, the campaign ends `partially_sent`, and `send_draft_campaign()` again later reaches only the people not yet emailed, never anyone twice. `sent_this_month` of `monthly_allotment` is the plan's monthly allowance and stops nothing: never say a campaign is held up by it.
 - `send_offer_email()` always carries a promo code, so it is never the way to send a check-in with no offer. Answering `failed` or `deferred`, it did not send: tell the owner.
 - `min_visits` under 3 for newer customers is refused `min_visits_too_low`: two visits are one gap, not a habit.
